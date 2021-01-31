@@ -1,1 +1,1 @@
-Welcome to the PythonLearning wiki!
+占位符的作用，同i，j变量等
